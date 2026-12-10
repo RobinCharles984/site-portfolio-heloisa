@@ -11,7 +11,7 @@ export const brokerProfile = {
   role: 'Corretora de Imóveis',
   agency: 'Maria Helena Imóveis',
   city: 'Caxambu, MG',
-  creci: 'CRECI-MG 00000',
+  creci: 'CRECI-MG 0043049',
   coverImage: '/heloisa-capa.jpg',
   headline:
     'Corretora na Maria Helena Imóveis. Encontre o imóvel ideal em Caxambu com segurança e atendimento próximo.',
@@ -20,7 +20,7 @@ export const brokerProfile = {
     'Como corretora de imóveis na Maria Helena Imóveis, em Caxambu, acompanho cada etapa da compra, venda ou avaliação com transparência e atenção aos detalhes.',
     'Unindo atendimento próximo à estrutura e credibilidade da Maria Helena Imóveis, meu objetivo é conectar famílias e investidores aos espaços certos sem burocracia desnecessária.',
   ],
-  email: 'contato@heloisaprudente.com.br',
+  email: 'heloisamachadocorretora@gmail.com',
   phoneDisplay: '(35) 98853-1464',
   whatsappNumber: '5535988531464',
   whatsappMessage:
