@@ -44,22 +44,25 @@ export function Contact() {
             </div>
 
             <div className="flex flex-col items-start justify-center rounded-2xl bg-gradient-to-br from-[#5D4037] to-[#3E2723] p-7 text-white shadow-md md:col-span-5">
-              <p className="font-serif text-2xl font-semibold">
+            <span className="rounded-full bg-white/15 px-3 py-1 text-[11px] font-medium uppercase tracking-widest text-[#EFE5D8]">
+                {brokerProfile.agency}
+            </span>
+            <p className="mt-3 font-serif text-2xl font-semibold">
                 Atendimento rápido pelo WhatsApp
-              </p>
-              <p className="mt-2 text-sm text-[#EFE5D8]/85">
+            </p>
+            <p className="mt-2 text-sm text-[#EFE5D8]/85">
                 Clique abaixo para abrir o chat diretamente com {brokerProfile.name.split(' ')[0]}.
-              </p>
+            </p>
 
-              <a
+            <a
                 href={getWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-6 inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-[#3E2723] shadow transition-transform hover:-translate-y-0.5"
-              >
+            >
                 <MessageCircle className="h-4 w-4 text-[#5D4037]" />
                 Iniciar conversa
-              </a>
+            </a>
             </div>
           </div>
         </div>

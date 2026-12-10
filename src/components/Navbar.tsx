@@ -4,13 +4,18 @@ import { handleSmoothAnchorClick } from '../utils/smoothScroll';
 export function Navbar() {
   return (
     <header className="sticky top-0 z-30 border-b border-[#E8DDD1]/80 bg-[#FCFBF9]/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3.5">
         <a
           href="#inicio"
           onClick={handleSmoothAnchorClick}
-          className="font-serif text-xl font-semibold tracking-tight text-[#3E2723]"
+          className="flex flex-col leading-tight"
         >
-          {brokerProfile.name}
+          <span className="font-serif text-xl font-semibold tracking-tight text-[#3E2723]">
+            {brokerProfile.name}
+          </span>
+          <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#8C6A4F]">
+            {brokerProfile.agency}
+          </span>
         </a>
 
         <nav className="hidden items-center gap-8 text-sm font-medium text-[#6D4C41] md:flex">

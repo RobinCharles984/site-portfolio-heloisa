@@ -9,19 +9,22 @@ export interface HighlightCard {
 export const brokerProfile = {
   name: 'Heloisa Machado Prudente',
   role: 'Corretora de Imóveis',
+  agency: 'Maria Helena Imóveis',
   city: 'Caxambu, MG',
-  creci: 'CRECI-MG 0043049',
+  creci: 'CRECI-MG 00000',
   coverImage: '/heloisa-capa.jpg',
-  headline: 'Encontre o imóvel ideal em Caxambu com segurança e atendimento próximo.',
+  headline:
+    'Corretora na Maria Helena Imóveis. Encontre o imóvel ideal em Caxambu com segurança e atendimento próximo.',
   aboutTitle: 'Sobre Heloisa',
   aboutParagraphs: [
-    'Atuando no mercado imobiliário de Caxambu e região, acompanho cada etapa da compra, venda ou avaliação de imóveis com transparência e atenção aos detalhes.',
-    'O objetivo é entender o momento de cada família ou investidor para conectar pessoas aos espaços certos, sem burocracia desnecessária.',
+    'Como corretora de imóveis na Maria Helena Imóveis, em Caxambu, acompanho cada etapa da compra, venda ou avaliação com transparência e atenção aos detalhes.',
+    'Unindo atendimento próximo à estrutura e credibilidade da Maria Helena Imóveis, meu objetivo é conectar famílias e investidores aos espaços certos sem burocracia desnecessária.',
   ],
-  email: 'heloisamachadocorretora@gmail.com',
+  email: 'contato@heloisaprudente.com.br',
   phoneDisplay: '(35) 98853-1464',
   whatsappNumber: '5535988531464',
-  whatsappMessage: 'Olá Heloisa, vim pelo seu site e gostaria de conversar sobre imóveis em Caxambu.',
+  whatsappMessage:
+    'Olá Heloisa, vim pelo seu portfólio e gostaria de conversar sobre imóveis pela Maria Helena Imóveis em Caxambu.',
 };
 
 export const highlightCards: HighlightCard[] = [
@@ -32,9 +35,9 @@ export const highlightCards: HighlightCard[] = [
     icon: 'home',
   },
   {
-    id: 'regiao',
-    title: 'Conhecimento Local',
-    description: 'Visão prática dos bairros, potencial de valorização e oportunidades em Caxambu e Circuito das Águas.',
+    id: 'imobiliaria',
+    title: 'Maria Helena Imóveis',
+    description: 'Atuação respaldada pela estrutura, carteira selecionada e credibilidade da Maria Helena Imóveis em Caxambu.',
     icon: 'map',
     featured: true,
   },
